@@ -8,7 +8,7 @@ export function ExperienceSection() {
       title: "SDET",
       company: "Coupa Software",
       duration: "Nov 2024 – June 2025",
-      location: "Remote",
+      location: "Pune",
       type: "Full-time",
       achievements: [
         "Practiced test-driven development (TDD), performed stack validation, API testing, and end-to-end testing",
@@ -23,7 +23,7 @@ export function ExperienceSection() {
       title: "SDE Intern",
       company: "Careers360",
       duration: "June 2024 – Sep 2024",
-      location: "Noida, India",
+      location: "Gurgaon, India",
       type: "Internship",
       achievements: [
         "Improved UI performance of Edu Abroad platform via pagination and debouncing",

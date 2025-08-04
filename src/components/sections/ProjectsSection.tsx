@@ -8,7 +8,7 @@ export function ProjectsSection() {
     {
       title: "E-commerce Website",
       description: "A full-featured e-commerce platform with modern UI/UX, secure authentication, and comprehensive shopping features including product search, cart management, and responsive design.",
-      image: "/placeholder.svg", // We'll add a placeholder for now
+      image: "/placeholder.svg",
       technologies: ["React", "Redux Toolkit", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
       features: [
         "JWT Authentication & Authorization",
@@ -21,7 +21,25 @@ export function ProjectsSection() {
       githubUrl: "https://github.com/subham24092001/EcommerceMERN",
       liveUrl: "https://65faa402f697514481a023b2--admirable-platypus-d57ee8.netlify.app/",
       icon: ShoppingCart
-    }
+    },
+    {
+      title: "Task Master",
+      description: "A full-stack Todo list web application with secure user authentication and task management features. Users can sign up, log in, and perform CRUD operations on tasks through a responsive React + Tailwind interface.",
+      image: "/placeholder.svg",
+      technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
+      features: [
+        'User authentication: Sign up, log in, and log out functionality',
+        'Task management with Create, Read, Update, and Delete (CRUD) operations',
+        'Persistent login using localStorage for session management',
+        'Responsive and clean UI built with Tailwind CSS',
+        'RESTful backend API built using Express.js and Node.js',
+        'MongoDB integration for storing user-specific tasks'
+      ],
+      githubUrl: "https://github.com/subham24092001/TaskMasterMERN",
+      liveUrl: "https://661bb1eb528b3d51517dac6a--friendly-cheesecake-7771f2.netlify.app/",
+      icon: ShoppingCart
+    },
+
   ];
 
   return (
@@ -33,14 +51,14 @@ export function ProjectsSection() {
           </h2>
           <div className="w-20 h-1 bg-gradient-primary mx-auto rounded-full"></div>
         </div>
-
+ 
         <div className="max-w-6xl mx-auto">
           {projects.map((project, index) => {
             const IconComponent = project.icon;
             return (
-              <Card 
+              <Card
                 key={index}
-                className="bg-gradient-card border-border/50 shadow-soft hover:shadow-electric transition-all duration-300 group overflow-hidden"
+                className="mb-12 bg-gradient-card border-border/50 shadow-soft hover:shadow-electric transition-all duration-300 group overflow-hidden"
               >
                 <CardContent className="p-0">
                   <div className="grid lg:grid-cols-2 gap-0">
@@ -59,7 +77,7 @@ export function ProjectsSection() {
                       <h3 className="text-3xl font-bold font-mono mb-4 group-hover:text-primary transition-colors">
                         {project.title}
                       </h3>
-                      
+
                       <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                         {project.description}
                       </p>
@@ -82,7 +100,7 @@ export function ProjectsSection() {
                         <h4 className="text-lg font-semibold mb-3 font-mono">Tech Stack:</h4>
                         <div className="flex flex-wrap gap-2">
                           {project.technologies.map((tech, techIndex) => (
-                            <Badge 
+                            <Badge
                               key={techIndex}
                               variant="outline"
                               className="border-primary/30 text-foreground hover:border-primary hover:bg-primary/10 transition-all duration-300"
@@ -95,7 +113,7 @@ export function ProjectsSection() {
 
                       {/* Action Buttons */}
                       <div className="flex gap-4">
-                        <Button 
+                        <Button
                           variant="outline"
                           className="border-primary/50 hover:border-primary hover:bg-primary/10 transition-all duration-300"
                           asChild
@@ -105,7 +123,7 @@ export function ProjectsSection() {
                             View Code
                           </a>
                         </Button>
-                        <Button 
+                        <Button
                           className="bg-gradient-primary hover:shadow-electric transition-all duration-300"
                           asChild
                         >
@@ -129,7 +147,7 @@ export function ProjectsSection() {
             <CardContent className="p-8">
               <h3 className="text-2xl font-bold font-mono mb-4">More Projects Coming Soon!</h3>
               <p className="text-muted-foreground">
-                I'm constantly working on new projects and exploring cutting-edge technologies. 
+                I'm constantly working on new projects and exploring cutting-edge technologies.
                 Check back soon for more exciting developments!
               </p>
             </CardContent>

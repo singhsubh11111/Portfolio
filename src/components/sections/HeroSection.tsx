@@ -56,7 +56,8 @@ export function HeroSection() {
           {/* Profile Image Placeholder */}
           <div className="mb-8 flex justify-center">
             <div className="w-32 h-32 rounded-full bg-gradient-primary flex items-center justify-center shadow-electric border-4 border-primary/20 animate-glow">
-              <span className="text-4xl font-bold text-white">SS</span>
+              {/* <span className="text-4xl font-bold text-white">SS</span> */}
+              <img src="/img.png" alt="Profile" className="w-full h-full object-cover rounded-full" />
             </div>
           </div>
           

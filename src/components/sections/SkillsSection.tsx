@@ -37,7 +37,7 @@ export function SkillsSection() {
     {
       title: "Cloud & Testing",
       icon: Cloud,
-      skills: ["AWS (basic)", "Kubernetes (basic)", "TDD", "Automation Testing"],
+      skills: ["AWS (basic)", "TDD", "Automation Testing"],
       color: "text-cyan-500"
     },
     {
